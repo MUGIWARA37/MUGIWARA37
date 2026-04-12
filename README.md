@@ -34,7 +34,7 @@
 
 | **Category** | **Payloads** |
 | :--- | :--- |
-| 🔴 **Pwn / Rev / CTF** | ![GDB](https://img.shields.io/badge/GDB%2Fpwndbg-black?style=for-the-badge&logo=gnu&logoColor=red) ![Ghidra](https://img.shields.io/badge/Ghidra-black?style=for-the-badge&logo=ghidra&logoColor=red) ![pwntools](https://img.shields.io/badge/pwntools-black?style=for-the-badge&logo=python&logoColor=red) ![ROPgadget](https://img.shields.io/badge/ROPgadget-black?style=for-the-badge&logoColor=red) |
+| 🔴 **Pwn / Rev / CTF** | ![GDB](https://img.shields.io/badge/GDB%2Fpwndbg-black?style=for-the-badge&logo=gnu&logoColor=red) ![Ghidra](https://img.shields.io/badge/Ghidra-black?style=for-the-badge&logoColor=red) ![pwntools](https://img.shields.io/badge/pwntools-black?style=for-the-badge&logo=python&logoColor=red) ![ROPgadget](https://img.shields.io/badge/ROPgadget-black?style=for-the-badge&logoColor=red) |
 | 🌐 **Web Security** | ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![SQLMap](https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge&logoColor=white) ![FFUF](https://img.shields.io/badge/FFUF-black?style=for-the-badge&logoColor=orange) ![Nikto](https://img.shields.io/badge/Nikto-black?style=for-the-badge&logoColor=orange) |
 | 📡 **Network / OSINT** | ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-4EAA25?style=for-the-badge&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white) ![Shodan](https://img.shields.io/badge/Shodan-black?style=for-the-badge&logoColor=red) |
 | 🧬 **Malware / Binary** | ![Assembly](https://img.shields.io/badge/x86_ASM-A8B9CC?style=for-the-badge&logo=intel&logoColor=black) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) |
@@ -48,8 +48,8 @@
 </h3>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MUGIWARA37&show_icons=true&theme=radical&hide_border=true&title_color=00ff00&icon_color=00ff00&text_color=ffffff&bg_color=0d1117" height="180" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUGIWARA37&layout=compact&theme=radical&hide_border=true&title_color=00ff00&text_color=ffffff&bg_color=0d1117" height="180" alt="languages graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MUGIWARA37&show_icons=true&theme=radical&hide_border=true&title_color=00ff00&icon_color=00ff00&text_color=ffffff&bg_color=0d1117" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUGIWARA37&layout=compact&theme=radical&hide_border=true&title_color=00ff00&text_color=ffffff&bg_color=0d1117" height="180" />
 </div>
 
 <div align="center">
@@ -66,10 +66,32 @@
 
 <div align="center">
 
-[![phantom-shell](https://github-readme-stats.vercel.app/api/pin/?username=MUGIWARA37&repo=phantom-shell&theme=radical&hide_border=true&title_color=00ff00&bg_color=0d1117)](https://github.com/MUGIWARA37/phantom-shell)
-[![web-reaper](https://github-readme-stats.vercel.app/api/pin/?username=MUGIWARA37&repo=web-reaper&theme=radical&hide_border=true&title_color=00ff00&bg_color=0d1117)](https://github.com/MUGIWARA37/web-reaper)
-[![net-ghost](https://github-readme-stats.vercel.app/api/pin/?username=MUGIWARA37&repo=net-ghost&theme=radical&hide_border=true&title_color=00ff00&bg_color=0d1117)](https://github.com/MUGIWARA37/net-ghost)
-[![bin-dissect](https://github-readme-stats.vercel.app/api/pin/?username=MUGIWARA37&repo=bin-dissect&theme=radical&hide_border=true&title_color=00ff00&bg_color=0d1117)](https://github.com/MUGIWARA37/bin-dissect)
+<table>
+  <tr>
+    <td width="50%">
+      <h3>📦 <a href="https://github.com/MUGIWARA37/phantom-shell">phantom-shell</a></h3>
+      <p>Custom reverse shell with encrypted C2 comms and evasion techniques.</p>
+      <p>🟠 C &nbsp;|&nbsp; <code>Malware Dev</code></p>
+    </td>
+    <td width="50%">
+      <h3>📦 <a href="https://github.com/MUGIWARA37/web-reaper">web-reaper</a></h3>
+      <p>Automated web vuln scanner — SQLi, XSS, SSRF detection pipeline.</p>
+      <p>🔵 Python &nbsp;|&nbsp; <code>Web Sec</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>📦 <a href="https://github.com/MUGIWARA37/net-ghost">net-ghost</a></h3>
+      <p>Passive network recon & OSINT aggregator. Stays under the radar.</p>
+      <p>🔵 Python &nbsp;|&nbsp; <code>OSINT</code></p>
+    </td>
+    <td width="50%">
+      <h3>📦 <a href="https://github.com/MUGIWARA37/bin-dissect">bin-dissect</a></h3>
+      <p>Binary analysis framework — unpacking, CFG extraction & patching.</p>
+      <p>🟤 Rust &nbsp;|&nbsp; <code>Rev Eng</code></p>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -89,7 +111,7 @@
 [ always hacking · always building · always learning ]
 ```
 
-  <sub><i>End of transmission...</i></sub>
+<sub><i>End of transmission...</i></sub>
 
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGN6bzN3dDgyd3k5NnJvd2IzdWFramlrcjByNDhrYjdiZWo0OHMweSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/6OnORU2QlYQgPXyTLO/giphy.gif" width="100%" height="200"/>
 
