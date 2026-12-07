@@ -17,15 +17,6 @@
   <samp>&gt; /var/log/about_me.txt_</samp><br><br>
 </h3>
 
-```diff
-+ Developer by day. Hacker by curiosity.
-+ I build tools, break systems, and understand both sides of the wire.
-+ My work lives at the intersection of security research and software engineering.
-- CTF player — I enjoy breaking things apart to see how they tick.
-+ Skilled in reverse engineering, binary exploitation, network recon & web attacks.
-- Currently: [active CTF / project] | Studying: [topic]
-```
-
 ---
 
 <h3 align="center">
