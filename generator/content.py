@@ -144,5 +144,5 @@ SECTIONS = [
 ]
 
 # ── footer ──────────────────────────────────────────────────────────────────
-MOTTO = "[ always hacking · always building · always learning ]"
+MOTTO = "[ always look between the lines ]"
 SIGNOFF = "logout · connection to mugiwara37 closed · end of transmission"

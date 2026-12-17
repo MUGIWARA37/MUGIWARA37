@@ -71,5 +71,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="[ always hacking · always building · always learning ] logout, end of transmission." />
+  <img src="assets/footer.svg" width="100%" alt="[ always look between the lines ] logout, end of transmission." />
 </p>
