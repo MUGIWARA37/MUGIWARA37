@@ -1,109 +1,75 @@
-<!-- MUGIWARA37 GitHub Profile README -->
-<div align="center">
+<!--
+  MUGIWARA37 · profile README
+  Every image in assets/ except banner.gif is drawn by generator/build.py from generator/content.py.
+  Change the text there, run `python3 generator/build.py`, commit.
+  .github/workflows/refresh.yml redraws the live panels (stats, activity, cards) daily.
+-->
 
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnFoeW43OTgzZWZzcnBnZ3ZjMnNrMnE1NzRsNWo2Mm8zbWJmdGhwaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3ohzdUph3rphZwJuQU/giphy.gif" width="100%" height="200"/>
+<p align="center">
+  <img src="assets/banner.gif" width="100%" alt="Animated banner" />
+</p>
 
-# SYSTEM_USER: MUGIWARA37
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="MUGIWARA37, security researcher and full-stack developer. Boot log: initializing environment; loading modules pwn, rev, web, osint; main quest: CTF player and cybersec engineer; status: online." />
+</p>
 
-### Security Researcher & Full-Stack Developer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.svg" />
+  <img src="assets/h-about-light.svg" width="100%" alt="$ neofetch" />
+</picture>
+<p>
+  <img src="assets/about.svg" width="100%" alt="neofetch-style card: role, schools, focus areas, stack, latest project, repositories and uptime, next to a pixel-art straw hat." />
+</p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=VT323&size=25&duration=3000&pause=1000&color=00FF00&center=true&vCenter=true&width=500&lines=Initializing+Environment...;Loading+Modules:+Pwn,+Rev,+Web,+OSINT;Main+quest:+CTF+Player+%26+Cybersec+Engineer;Status:+Online" alt="Typing SVG" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-skills-dark.svg" />
+  <img src="assets/h-skills-light.svg" width="100%" alt="$ ls /bin/skills_and_tools/" />
+</picture>
+<p>
+<!-- skills:start -->
+<img src="assets/skills.svg" width="100%" alt="Skills and tools. pwn rev: gdb/pwndbg, ghidra, pwntools, ropgadget, x86 asm. web sec: burp suite, sqlmap, ffuf, nikto. net osint: wireshark, nmap, metasploit, shodan. cloud sec: cloud custodian, localstack, aws, terraform, cis benchmarks. ai llm: rag, bm25, constrained decoding, qwen, pydantic. languages: c, c++, rust, python, java, php, javascript. web dev: react, vue, node.js, django, flask, tailwind. infra: linux, kali, docker, git, mysql, postgresql." />
+<!-- skills:end -->
+</p>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg" />
+  <img src="assets/h-projects-light.svg" width="100%" alt="$ ls -la ~/projects" />
+</picture>
+<!-- cards:start -->
+<p align="center">
+  <a href="https://github.com/MUGIWARA37/Cloud-Audit"><img src="assets/card-cloud-audit.svg" width="49%" alt="Cloud-Audit: CSPM pipeline that audits AWS against CIS benchmarks: Cloud Custodian + LocalStack scans, severity triage, HTML/CSV reports and Terraform fixes." /></a>
+  <a href="https://github.com/MUGIWARA37/RAG-against-the-machine"><img src="assets/card-rag-against-the-machine.svg" width="49%" alt="RAG-against-the-machine: Fully local RAG over the vLLM codebase: Markdown- and Python-aware chunking, from-scratch BM25 retrieval and Qwen3-0.6B answers." /></a>
+  <a href="https://github.com/MUGIWARA37/Fly-in"><img src="assets/card-fly-in.svg" width="49%" alt="Fly-in: Drone-swarm routing through restricted, priority and capacity-limited zones, with DFS path search and a turn-by-turn simulation." /></a>
+  <a href="https://github.com/MUGIWARA37/Call_Me_Maybe"><img src="assets/card-call-me-maybe.svg" width="49%" alt="Call_Me_Maybe: Natural language to function calls with sub-1B models: token-level constrained decoding forces a real function name and type-correct arguments." /></a>
+  <a href="https://github.com/MUGIWARA37/Codexion"><img src="assets/card-codexion.svg" width="49%" alt="Codexion: Dining-philosophers twist in C: coder threads race for shared USB dongles before burnout, under FIFO or earliest-deadline-first scheduling." /></a>
+  <a href="https://github.com/MUGIWARA37/Gym_tracker"><img src="assets/card-gym-tracker.svg" width="49%" alt="Gym_tracker: Full-stack tracker for workouts, nutrition and body progress: Django REST + JWT on the back, Vue 3, Pinia and Tailwind up front." /></a>
+</p>
+<!-- cards:end -->
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-journey-dark.svg" />
+  <img src="assets/h-journey-light.svg" width="100%" alt="$ git log --graph --all" />
+</picture>
+<p>
+  <img src="assets/journey.svg" width="100%" alt="Every repository as a git log: C projects at 1337 first, then Python and full-stack work, newest at the top." />
+</p>
 
-<h3 align="center">
-  <samp>&gt; /var/log/about_me.txt_</samp><br><br>
-</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stats-dark.svg" />
+  <img src="assets/h-stats-light.svg" width="100%" alt="$ cat /proc/stat" />
+</picture>
+<p>
+  <img src="assets/stats.svg" width="100%" alt="GitHub stats: contributions, active days, longest streak, best day, repositories, followers and language breakdown." />
+</p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg" />
+  <img src="assets/h-activity-light.svg" width="100%" alt="$ tail -f /var/log/activity.log" />
+</picture>
+<p>
+  <img src="assets/activity.svg" width="100%" alt="Contribution calendar for the last twelve months with a weekly activity trace." />
+</p>
 
-<h3 align="center">
-  <samp>&gt; /bin/skills_and_tools</samp><br><br>
-</h3>
-
-| **Category** | **Payloads** |
-| :--- | :--- |
-| 🔴 **Pwn / Rev / CTF** | ![GDB](https://img.shields.io/badge/GDB%2Fpwndbg-black?style=for-the-badge&logo=gnu&logoColor=red) ![Ghidra](https://img.shields.io/badge/Ghidra-black?style=for-the-badge&logoColor=red) ![pwntools](https://img.shields.io/badge/pwntools-black?style=for-the-badge&logo=python&logoColor=red) ![ROPgadget](https://img.shields.io/badge/ROPgadget-black?style=for-the-badge&logoColor=red) |
-| 🌐 **Web Security** | ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![SQLMap](https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge&logoColor=white) ![FFUF](https://img.shields.io/badge/FFUF-black?style=for-the-badge&logoColor=orange) ![Nikto](https://img.shields.io/badge/Nikto-black?style=for-the-badge&logoColor=orange) |
-| 📡 **Network / OSINT** | ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-4EAA25?style=for-the-badge&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white) ![Shodan](https://img.shields.io/badge/Shodan-black?style=for-the-badge&logoColor=red) |
-| 🧬 **Malware / Binary** | ![Assembly](https://img.shields.io/badge/x86_ASM-A8B9CC?style=for-the-badge&logo=intel&logoColor=black) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) |
-| 💻 **Development** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) |
-| ⚙️ **Infra / OS** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
-
----
-
-<h3 align="center">
-  <samp>&gt; /proc/stat</samp><br><br>
-</h3>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MUGIWARA37&show_icons=true&theme=radical&hide_border=true&title_color=00ff00&icon_color=00ff00&text_color=ffffff&bg_color=0d1117" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUGIWARA37&layout=compact&theme=radical&hide_border=true&title_color=00ff00&text_color=ffffff&bg_color=0d1117" height="180" />
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=MUGIWARA37&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<h3 align="center">
-  <samp>&gt; ls -la ~/projects/</samp><br><br>
-</h3>
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>📦 <a href="https://github.com/MUGIWARA37/phantom-shell">phantom-shell</a></h3>
-      <p>Custom reverse shell with encrypted C2 comms and evasion techniques.</p>
-      <p>🟠 C &nbsp;|&nbsp; <code>Malware Dev</code></p>
-    </td>
-    <td width="50%">
-      <h3>📦 <a href="https://github.com/MUGIWARA37/web-reaper">web-reaper</a></h3>
-      <p>Automated web vuln scanner — SQLi, XSS, SSRF detection pipeline.</p>
-      <p>🔵 Python &nbsp;|&nbsp; <code>Web Sec</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>📦 <a href="https://github.com/MUGIWARA37/net-ghost">net-ghost</a></h3>
-      <p>Passive network recon & OSINT aggregator. Stays under the radar.</p>
-      <p>🔵 Python &nbsp;|&nbsp; <code>OSINT</code></p>
-    </td>
-    <td width="50%">
-      <h3>📦 <a href="https://github.com/MUGIWARA37/bin-dissect">bin-dissect</a></h3>
-      <p>Binary analysis framework — unpacking, CFG extraction & patching.</p>
-      <p>🟤 Rust &nbsp;|&nbsp; <code>Rev Eng</code></p>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<h3 align="center">
-  <samp>&gt; /var/log/activity.log</samp><br><br>
-</h3>
-
-![MUGIWARA37's Graph](https://github-readme-activity-graph.vercel.app/graph?username=MUGIWARA37&theme=github-compact&hide_border=true&color=00ff00&line=00ff00&point=ffffff)
-
----
-
-<div align="center">
-
-```
-[ always hacking · always building · always learning ]
-```
-
-<sub><i>End of transmission...</i></sub>
-
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGN6bzN3dDgyd3k5NnJvd2IzdWFramlrcjByNDhrYjdiZWo0OHMweSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/6OnORU2QlYQgPXyTLO/giphy.gif" width="100%" height="200"/>
-
-</div>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="[ always hacking · always building · always learning ] logout, end of transmission." />
+</p>
